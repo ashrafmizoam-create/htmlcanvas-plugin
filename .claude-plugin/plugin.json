@@ -1,7 +1,7 @@
 {
   "name": "htmlcanvas",
   "description": "HTMLCanvas Editor - a browser-based visual editor for designing HTML slide decks, pages, and documents. Runs locally, syncs with AI coding tools.",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "author": {
     "name": "Ashraf Mizo",
     "email": "ashraf@ashrafbuilds.com"
