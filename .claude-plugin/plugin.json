@@ -1,0 +1,13 @@
+{
+  "name": "htmlcanvas",
+  "description": "HTMLCanvas Editor - a browser-based visual editor for designing HTML slide decks, pages, and documents. Runs locally, syncs with AI coding tools.",
+  "version": "1.0.5",
+  "author": {
+    "name": "Ashraf Mizo",
+    "email": "ashraf@ashrafbuilds.com"
+  },
+  "homepage": "https://ashrafbuilds.com",
+  "repository": "https://github.com/ashraf-mizo/htmlcanvas-plugin",
+  "license": "MIT",
+  "keywords": ["html", "editor", "canvas", "visual", "design", "slides", "ai-collaboration"]
+}
